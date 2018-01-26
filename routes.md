@@ -20,15 +20,16 @@
 * `GET /api/users` - returns the user information for the User Search feature
 * `POST /api/users` - sign up
 ## projects
-* `POST /api/projects` - create a project
-* `DELETE /api/projects/:id` - delete a project
-* `PATCH /api/projects/:id` - edit a project
 * `GET /api/projects` - returns relevant projects (filtered by data/params)
+* `GET /api/projects/:id` - returns project
+* `POST /api/projects` - create a project
+* `PATCH /api/projects/:id` - edit a project
+* `DELETE /api/projects/:id` - delete a project
 ## tasks
 * `GET /api/tasks` - returns relevant tasks (filtered by data/params)
 * `POST /api/tasks` - create a task
-* `DELETE /api/tasks/:id` - delete a task
 * `PATCH /api/tasks/:id` - edit a task
+* `DELETE /api/tasks/:id` - delete a task
 ## teams
 * `GET /api/teams` - returns relevant teams (filtered by data/params)
 * `GET /api/teams/:id` - returns team
