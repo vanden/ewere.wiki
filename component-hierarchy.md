@@ -1,10 +1,15 @@
 # Incomplete Rough Draft of Component Hierarchy
 
-* Login / Signup Page
+* Root
+  * App
+    * Top Nav Bar
+    * Sidebar
+    * Main Conent (hold all others)
+
+* Session
   * SessionFormContainer + SessionForm
     * Route: /#/login and /#/signup
     * State: errors.login
-  * Footer
 
 * App (once logged in)
   * SideBar
@@ -28,12 +33,12 @@
      * AddTaskContainer + AddTaskForm
 
 * Teams
-
-  Unsure what this will involve. Ran out of time to explore Asana
+  
+  Unsure what this will involve. Likely a new Team page, a show Team page, and an edit Team page
 
 * Profile for each user
 
-  Again, unsure what this will involve. Ran out of time to explore Asana
+  * User settings form 
 
   Likely:
 
