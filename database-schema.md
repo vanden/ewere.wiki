@@ -8,7 +8,7 @@
 id | integer | not null, primary key
 name|	string|	not null
 username|	string|	not null, indexed, unique
-email|	string|	not null, indexed
+email|	string|	not null (probably not indexed)
 password-digest|	string|	not null
 session_token|	string|	not null, unique, indexed
 created_at|	datetime|	not null
