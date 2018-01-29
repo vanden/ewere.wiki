@@ -3,7 +3,7 @@
 
 ## MVPs Common to all Projects 
 1. New account creation, login, and guest/demo login
-1. A production README (NB: check out the sample production README -- you'll write this later)
+1. A production README
 1. Hosting on Heroku
 
 ## Project Specific MVPs
