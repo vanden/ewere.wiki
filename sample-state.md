@@ -1,4 +1,4 @@
-(Very much preliminary; I have not yet had much chance to play with the app being cloned.)
+(Very much preliminary.)
  
 ```
 {
@@ -23,14 +23,15 @@
         title: "Learn more about tasks in target app",
         category: false,
         owner_id: 1,
-        project_id: null
+        project_id: 1
       },
     },
     teams: {
       1: {
         id: 1,
         name: "flurry",
-        members: [1, ],
+        member_ids: [1, ],
+        project_ids: [1, ],
       },
     },
     users: {
@@ -43,11 +44,11 @@
       1: {
         id: 1,
         name: "Sommat",
-        members: [1, ],
       },
     },
   },
   ui: {
+    // May or may not have these
     sidebar_collapsed: true/false,
     sidebar_favs_collapsed: true/false,
   },
