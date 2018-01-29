@@ -1,0 +1,1 @@
+![](https://www.dropbox.com/s/x8tmo77mwxfmlml/ewere_woreframes.pdf?dl=0)
