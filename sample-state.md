@@ -7,7 +7,7 @@
       1: {
         id: 1,
         name: "flurry",
-        members: [1, ],
+        member_ids: [1, ],
       },
     },
     tasks: {
@@ -24,14 +24,6 @@
         project_id: 1
       },
     },
-    teams: {
-      1: {
-        id: 1,
-        name: "flurry",
-        member_ids: [1, ],
-        project_ids: [1, ],
-      },
-    },
     users: {
       1: {
         id: 1,
@@ -42,11 +34,12 @@
       1: {
         id: 1,
         name: "Sommat",
+        team_id: 1,
       },
     },
   },
   ui: {
-    // May or may not have these
+    // Stretch goals:
     sidebar_collapsed: true/false,
     sidebar_favs_collapsed: true/false,
   },
