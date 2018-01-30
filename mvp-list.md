@@ -1,18 +1,13 @@
 # MVP List for the ewere fullstack project
 
 
-## MVPs Common to all Projects 
 1. New account creation, login, and guest/demo login
-1. A production README
 1. Hosting on Heroku
-
-## Project Specific MVPs
-
-4. Projects
+1. Tasks
     1. Adequate styling
     1. Smooth, bug-free navigation
     1. Adequate and appropriate seeds to demonstrate the feature
-1. Tasks
+1. Projects
     1. Adequate styling
     1. Smooth, bug-free navigation
     1. Adequate and appropriate seeds to demonstrate the feature
@@ -24,6 +19,7 @@
     1. Adequate styling
     1. Smooth, bug-free navigation
     1. Adequate and appropriate seeds to demonstrate the feature
+1. A production README
 1. **Bonus**: Calendar
     1. Adequate styling
     1. Smooth, bug-free navigation
