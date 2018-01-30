@@ -61,10 +61,4 @@ id|	integer|	not null, primary key
 user_id|	integer|	not null
 task_id|	integer|	not null
 
-## project_task
-|columns name | data type | details|
-|:-----------|------------:|:------------:|
-id|	integer|	not null, primary key
-project_id|	integer|	not null
-task_id	integer|	not null
-
+(The user_tasks table is for a stretch goal of allowing tasks to be assigned to users other than their authors.)
