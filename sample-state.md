@@ -14,14 +14,12 @@
       1: {
         id: 1,
         title: "Learn more about target app",
-        category: true,
         owner_id: 1,
         project_id: null
       },
       2: {
         id: 2,
         title: "Learn more about tasks in target app",
-        category: false,
         owner_id: 1,
         project_id: 1
       },
@@ -54,7 +52,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    TaksForm: ["Task name cannot be blank"],
+    TaskForm: ["Task name cannot be blank"],
   },
   session: {
     id: 1,
