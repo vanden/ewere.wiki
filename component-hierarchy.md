@@ -19,12 +19,10 @@
 * SideBar
   * State: visibility and the State for the subcomponents 
   * Components:
-    * ProjectsListContainer + ProjectList + ProjectItems
+    * ProjectsListContainer + ProjectList + ProjectItems + NewProjectPage/ModalContainer + NewProjectPage/Modal
       * State: projects
-    * FavouritesListContainer + FavouritesList + FavouriteItems (may not include)
-      * State: favouriteItems
-    * RecentListContainer + RecentList + RecentItems (may not include)
-      * State: recentItems
+    * TeamListContainer + TeamList + TeamItems + NewTeamPage/ModalContainer + NewTeamPage/Modal
+      * State: teams
 
 * TaskList
   * State: tasks
@@ -34,7 +32,7 @@
 
 * Teams
   
-  Unsure what this will involve. Likely a new Team page, a show Team page, and an edit Team page
+  Show Team page, and an Edit Team page (new Team is to be located in the sidebar)
 
 * Profile for each user
 
@@ -42,4 +40,13 @@
 
   Likely:
 
-  * State: user data (email, organization, teams, etc), preferences (if implemented)
+  * State: user data (email, organization, teams, etc)
+
+* Stretch Goals
+
+  * Sidebar components
+    * FavouritesListContainer + FavouritesList + FavouriteItems (may not include)
+      * State: favouriteItems
+    * RecentListContainer + RecentList + RecentItems (may not include)
+      * State: recentItems
+  * User preferences
