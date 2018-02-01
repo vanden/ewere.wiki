@@ -1,5 +1,7 @@
 # Welcome to the ewere wiki!
 
+The deployed app can be found [on Heroku](https://ewere.herokuapp.com/).
+
 ## Required Pages
 
 + [MVP List](mvp-list)
